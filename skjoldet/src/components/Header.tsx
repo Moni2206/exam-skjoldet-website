@@ -51,7 +51,7 @@ export default function Header() {
             <button
               type="button"
               onClick={() => setIsDesktopOpen(!isDesktopOpen)} // Vender åben/lukket om ved klik
-              className="flex items-center gap-2 text-sm font-medium text-white transition-colors hover:text-[#b1d8b7]"
+              className="flex items-center gap-2 font-medium  transition-colors text-md  text-[var(--heading)]  hover:bg-[var(--sage)]]"
             >
               Cases & Insights
               {/* Pilen drejer 180 grader rundt når menuen er åben */}
@@ -141,7 +141,7 @@ export default function Header() {
               <button
                 type="button"
                 onClick={() => setIsMobileCasesOpen(!isMobileCasesOpen)}
-                className="flex w-full items-center justify-between px-10 py-4 text-xl font-normal text-white hover:bg-[#273B2B]"
+                className="flex w-full items-center justify-between px-10 py-4 text-xl  text-[var(--heading)]  hover:bg-[var(--sage)]"
               >
                 <span>Cases and results</span>
                 <ChevronDown
