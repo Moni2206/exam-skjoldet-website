@@ -6,6 +6,7 @@ import Link from "next/link";
 import { Menu, X, ChevronDown } from "lucide-react";
 import Button from "@/components/Button";
 import { CASES } from "@/components/menu/MenuCasesInsights";
+import { div } from "framer-motion/m";
 
 export default function Header() {
   // Mine tre "kontakter" der husker om menuerne er åbne (true) eller lukkede (false)
@@ -63,7 +64,9 @@ export default function Header() {
             </button>
 
             {/* Min genanvendelige Button-komponent */}
-            <Button href="/contact">Contact us</Button>
+            <div className="text-lg">
+              <Button href="/contact">Contact us</Button>
+            </div>
           </nav>
 
           {/* Burger-ikon til mobil: Vises kun på mobil (md:hidden) */}
