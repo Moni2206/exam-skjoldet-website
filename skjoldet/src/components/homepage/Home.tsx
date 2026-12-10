@@ -3,6 +3,8 @@ import Hero from "@/components/homepage/Hero";
 import StoppingFraud from "@/components/homepage/StoppingFraud";
 import CasesInsights from "@/components/homepage/CasesInsights";
 import DigitalFraud from "@/components/homepage/DigitalFraud";
+import IntelligenceLayer from "@/components/homepage/IntelligenceLayer";
+import Benefits from "@/components/homepage/Benefits";
 
 import Footer from "@/components/Footer";
 
@@ -42,6 +44,8 @@ export default function Home() {
         <StoppingFraud />
         <DigitalFraud />
         <CasesInsights />
+        <IntelligenceLayer />
+        <Benefits />
       </main>
       <Footer />
     </div>
