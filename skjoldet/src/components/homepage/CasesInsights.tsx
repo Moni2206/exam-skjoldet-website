@@ -13,6 +13,67 @@ export default function CasesInsights() {
         We have helped many companies to stop fraud and protect their customers.
         Here are some of our cases and insights.
       </p>
+      <div className="mx-auto max-w-[1200px] mt-8 grid grid-cols-1 gap-8 md:grid-cols-3">
+        <div className="bg-[var(--section-green)] flex flex-col overflow-hidden rounded-xl">
+          <img
+            className="h-[200px] w-full rounded-t-lg bg-white object-cover"
+            src="/cases/goWish.png"
+            alt=""
+          />
+          <div className="flex flex-1 flex-col gap-4 p-4 text-left">
+            <p className="font-bold text-[var(--heading)]">Ønskeskyen </p>
+            <p>
+              Warning users before they reach a fake shop. Ønskeskyen is one of
+              Denmark’s wishlist platforms, with a large share of gift shopping.
+              SKJOLDET now warns their users in the app when a link leads to a
+              suspected fake webshop, before any money moves.
+            </p>
+          </div>
+          <div className="mb-4 text-center text-lg">
+            <Button href="/overview/customer-cases">Learn More</Button>
+          </div>
+        </div>
+        <div className="bg-[var(--section-green)] flex flex-col overflow-hidden rounded-xl">
+          <img
+            className="h-[200px] w-full rounded-t-lg bg-white object-cover"
+            src="/cases/Results.png"
+            alt=""
+          />
+          <div className="flex flex-1 flex-col gap-4 p-4 text-left">
+            <p className="font-bold text-[var(--heading)]">
+              Backed by a strong network
+            </p>
+            <p>
+              SKJOLDET works with leading institutions, funders and innovation
+              partners across Denmark and Europe, from research to payments, to
+              stop fraud before it reaches consumers.
+            </p>
+          </div>
+          <div className="mb-4 text-center text-lg">
+            <Button href="/overview/customer-cases">Learn More</Button>
+          </div>
+        </div>
+
+        <div className="bg-[var(--section-green)] flex flex-col overflow-hidden rounded-xl">
+          <img
+            className="h-[200px] w-full rounded-t-lg bg-white object-cover"
+            src="/cases/skjoldet-partner-logoer.png"
+            alt=""
+          />
+          <div className="flex flex-1 flex-col gap-4 p-4 text-left">
+            <p className="font-bold text-[var(--heading)]">
+              Results that can be measured
+            </p>
+            <p>
+              Early results from Ønskeskyen: [XX] warnings issued to users, and
+              [XX]% of fake shops detected in testing.
+            </p>
+          </div>
+          <div className="mb-4 text-center text-lg">
+            <Button href="/overview/customer-cases">Learn More</Button>
+          </div>
+        </div>
+      </div>
     </section>
   );
 }
