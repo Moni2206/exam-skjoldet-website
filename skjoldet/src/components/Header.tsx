@@ -6,8 +6,6 @@ import Link from "next/link";
 import { Menu, X, ChevronDown } from "lucide-react";
 import Button from "@/components/Button";
 import { CASES } from "@/components/menu/MenuCasesInsights";
-import { div } from "framer-motion/m";
-
 export default function Header() {
   // Mine tre "kontakter" der husker om menuerne er åbne (true) eller lukkede (false)
   const [isDesktopOpen, setIsDesktopOpen] = useState(false); // Den brede menu på computer
@@ -52,7 +50,7 @@ export default function Header() {
             <button
               type="button"
               onClick={() => setIsDesktopOpen(!isDesktopOpen)} // Vender åben/lukket om ved klik
-              className="flex items-center gap-2 font-medium  transition-colors text-md  text-[var(--heading)]  hover:bg-[var(--sage)]]"
+              className="flex items-center gap-2 font-medium text-md text-[var(--heading)] transition-colors hover:text-[var(--sage)]"
             >
               Cases & Insights
               {/* Pilen drejer 180 grader rundt når menuen er åben */}
