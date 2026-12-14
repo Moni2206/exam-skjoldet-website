@@ -86,10 +86,11 @@ export default function CasesInsightsPage() {
         <section className=" mx-auto max-w-6xl px-6 pb-20 md:pb-28">
           <h2 className="mb-8 text-left">Results & Partners</h2>
 
-          <div className="mx-auto max-w-6xl grid overflow-hidden rounded-xl gap-4  md:grid-cols-2">
-            <div className="border-[var(--sage)]/30 bg-[var(--section-green)] border  overflow-hidden rounded-xl grid md:grid-cols-2">
+          <div className="mx-auto max-w-6xl grid overflow-hidden rounded-xl gap-4 md:grid-cols-2">
+            {/* Kort 1 */}
+            <div className="border-[var(--sage)]/30 bg-[var(--section-green)] border overflow-hidden rounded-xl grid md:grid-cols-2">
               <img
-                className="h-[200px] md:h-full  w-full object-cover "
+                className="h-[200px] md:h-full w-full object-cover"
                 src="/cases/Results.png"
                 alt=""
               />
@@ -102,15 +103,17 @@ export default function CasesInsightsPage() {
                   innovation partners across Denmark and Europe, from research
                   to payments, to stop fraud before it reaches consumers.
                 </p>
-                <div className="mb-4 text-center text-lg">
+                {/* TILFØJ mt-auto HER */}
+                <div className="mt-auto pt-2 text-center text-lg">
                   <Button href="/overview/customer-cases">Learn More</Button>
                 </div>
               </div>
             </div>
 
-            <div className="border-[var(--sage)]/30 bg-[var(--section-green)] border  overflow-hidden rounded-xl grid md:grid-cols-2">
+            {/* Kort 2 */}
+            <div className="border-[var(--sage)]/30 bg-[var(--section-green)] border overflow-hidden rounded-xl grid md:grid-cols-2">
               <img
-                className="h-[200px] md:h-full w-full bg-white object-cover "
+                className="h-[200px] md:h-full w-full bg-white object-cover"
                 src="/cases/skjoldet-partner-logoer.png"
                 alt=""
               />
@@ -122,7 +125,8 @@ export default function CasesInsightsPage() {
                   Early results from Ønskeskyen: [XX] warnings issued to users,
                   and [XX]% of fake shops detected in testing.
                 </p>
-                <div className="mb-4 text-center text-lg">
+                {/* TILFØJ mt-auto HER */}
+                <div className="mt-auto pt-2 text-center text-lg">
                   <Button href="/overview/customer-cases">Learn More</Button>
                 </div>
               </div>
