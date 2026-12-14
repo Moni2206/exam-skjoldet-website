@@ -19,16 +19,18 @@
   --orange: #ff6b2c;
 }
 
-p,
-h1,
-h2,
-h3,
-h4 {
-  color: var(--heading);
-}
+@layer base {
+  p,
+  h1,
+  h2,
+  h3,
+  h4 {
+    color: var(--heading);
+  }
 
-p {
-  color: var(--p);
+  p {
+    color: var(--p);
+  }
 }
 @theme inline {
   --color-background: var(--background);

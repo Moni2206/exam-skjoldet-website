@@ -1,6 +1,8 @@
+import Button from "@/components/Button";
+
 export default function Benefits() {
   return (
-    <section className="bg-[var(--section-dark)] px-6 md:py-[8rem] py-[2rem] ">
+    <section className="bg-linear-to-b from-[var(--section-dark)] from-70% to-[var(--section-green)] to-100% px-6 md:py-[4rem] py-[2rem] ">
       <div className="container mx-auto text-center ">
         <h2 className="   font-semibold">
           Our platform deliver the following benefits
@@ -64,6 +66,11 @@ export default function Benefits() {
             evolving regulatory requirements, such as PSD3, DSA & PSR.
           </p>
         </div>
+      </div>
+
+      <div className=" text-center md:mt-10 mt-2 md:text-xl text-sm">
+        <h2>Protect your business and customers</h2>
+        <Button href="/contact">Contact us</Button>
       </div>
     </section>
   );

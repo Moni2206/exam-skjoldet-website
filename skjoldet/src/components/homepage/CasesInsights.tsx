@@ -5,7 +5,7 @@ export default function CasesInsights() {
     <section className="bg-[var(--section-dark)] px-8 pt-[72px] pb-24 ">
       <div className="mx-auto max-w-[1200px] flex flex-row justify-between text-center">
         <h2>Cases & insights</h2>
-        <div className="text-lg mb-2">
+        <div className="md:text-lg text-sm mb-2 ml-1 md:ml-0">
           <Button href="/overview/Cases-Insights">See our cases</Button>
         </div>
       </div>
@@ -29,7 +29,7 @@ export default function CasesInsights() {
               suspected fake webshop, before any money moves.
             </p>
           </div>
-          <div className="mb-4 text-center text-lg">
+          <div className="mb-4 text-center md:text-lg text-sm">
             <Button href="/overview/customer-cases">Learn More</Button>
           </div>
         </div>
@@ -49,7 +49,7 @@ export default function CasesInsights() {
               stop fraud before it reaches consumers.
             </p>
           </div>
-          <div className="mb-4 text-center text-lg">
+          <div className="mb-4 text-center md:text-lg text-sm">
             <Button href="/overview/customer-cases">Learn More</Button>
           </div>
         </div>
@@ -69,7 +69,7 @@ export default function CasesInsights() {
               [XX]% of fake shops detected in testing.
             </p>
           </div>
-          <div className="mb-4 text-center text-lg">
+          <div className="mb-4 text-center md:text-lg text-sm">
             <Button href="/overview/customer-cases">Learn More</Button>
           </div>
         </div>

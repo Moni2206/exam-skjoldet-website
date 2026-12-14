@@ -1,13 +1,13 @@
 export default function Hero() {
   return (
-    <section className="px-4 py-16 md:px-6 md:py-20">
+    <section className="px-4  md:px-6  md:py-20">
       <div className="mb-12 grid grid-cols-1 gap-6 md:grid-cols-2">
         <div>
-          <h1 className="text-3xl font-bold text-[#142219]">
+          <h1 className=" font-bold">
             Ønskeskyen warns users about fake webshops
           </h1>
 
-          <p className="mt-4 text-[#1D3123]">
+          <p className="mt-4">
             SKJOLDET’s technology is built into Ønskeskyen (GoWish).
             <span className="mt-2 block">
               Users get a warning before they buy from a suspicious site.
