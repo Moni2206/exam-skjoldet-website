@@ -30,7 +30,9 @@ export default function CasesInsights() {
             </p>
           </div>
           <div className="mb-4 text-center md:text-lg text-sm">
-            <Button href="/overview/customer-cases">Learn More</Button>
+            <Button href="/overview/customer-cases">
+              Read Ønskeskyen case
+            </Button>
           </div>
         </div>
         <div className="bg-[var(--section-green)] flex flex-col overflow-hidden rounded-xl">
@@ -50,7 +52,7 @@ export default function CasesInsights() {
             </p>
           </div>
           <div className="mb-4 text-center md:text-lg text-sm">
-            <Button href="/overview/customer-cases">Learn More</Button>
+            <Button href="/overview/customer-cases">Meet our partners</Button>
           </div>
         </div>
 
@@ -70,7 +72,7 @@ export default function CasesInsights() {
             </p>
           </div>
           <div className="mb-4 text-center md:text-lg text-sm">
-            <Button href="/overview/customer-cases">Learn More</Button>
+            <Button href="/overview/customer-cases">See the results</Button>
           </div>
         </div>
       </div>

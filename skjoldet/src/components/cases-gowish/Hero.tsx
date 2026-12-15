@@ -1,9 +1,11 @@
+import Image from "next/image";
+
 export default function Hero() {
   return (
-    <section className="px-4  md:px-6  md:py-20">
+    <section className="px-4 md:px-6 md:py-20">
       <div className="mb-12 grid grid-cols-1 gap-6 md:grid-cols-2">
         <div>
-          <h1 className=" font-bold">
+          <h1 className="font-bold">
             Ønskeskyen warns users about fake webshops
           </h1>
 
@@ -14,25 +16,32 @@ export default function Hero() {
             </span>
           </p>
 
-          <div className="mt-12 flex gap-4">
-            <img
-              className="h-[80px] w-[80px] rounded-lg object-cover"
+          <div className="mt-12 flex items-center gap-4">
+            <Image
               src="/logo/skyen.png"
               alt="Ønskeskyen logo"
+              width={80}
+              height={80}
+              className="h-[80px] w-[80px] rounded-lg object-cover"
             />
-            <img
-              className="h-[80px] w-[240px] rounded-lg object-cover"
+            <Image
               src="/logo/Skjoldet-logo-white.svg"
               alt="SKJOLDET logo"
+              width={240}
+              height={80}
+              className="h-[80px] w-[240px] object-contain"
             />
           </div>
         </div>
 
-        <div>
-          <img
-            className="h-[260px] w-full rounded-lg object-cover md:h-full"
+        <div className="relative h-[260px] w-full overflow-hidden rounded-lg md:h-full md:min-h-[340px]">
+          <Image
             src="/cases/goWish.png"
             alt="Person using Ønskeskyen on a phone"
+            fill
+            priority
+            sizes="(max-width: 768px) 100vw, 50vw"
+            className="object-cover"
           />
         </div>
       </div>
@@ -57,13 +66,16 @@ export default function Hero() {
         </div>
       </div>
 
-      <div className="md:flex mt-10 grid-col Md-grid-0  overflow-hidden rounded-xl border border-[var(--sage)]/30 bg-[var(--section-green)] p-6">
-        <img
-          className=" md:w-[50%] w-full rounded-lg object-cover "
+      <div className="mt-10 flex flex-col gap-6 overflow-hidden rounded-xl border border-[var(--sage)]/30 bg-[var(--section-green)] p-6 md:flex-row md:items-center">
+        <Image
           src="/cases/mobiler.png"
           alt="Person using Ønskeskyen on a phone"
+          width={688}
+          height={384}
+          sizes="(max-width: 768px) 100vw, 50vw"
+          className="w-full rounded-lg object-cover md:w-[50%]"
         />
-        <div className="md:mt-16">
+        <div className="md:px-6">
           <h3 className="text-center">Trust matters most</h3>
           <p>
             Millions of people share wishes with family and friends on
