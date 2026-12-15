@@ -17,7 +17,6 @@ export const metadata = {
     template: "%s | SKJOLDET Business",
   },
   description: "Stopping fraud before money moves.",
-  s,
 };
 
 export default function RootLayout({ children }) {
