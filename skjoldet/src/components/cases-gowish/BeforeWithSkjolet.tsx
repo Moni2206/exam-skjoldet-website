@@ -5,13 +5,13 @@ export default function BeforeWithSkjolet() {
     <section className="md:px-6 px-4 pb-20 md:pb-28">
       {/* Det grønne kort: to kolonner på computer, under hinanden på mobil */}
       <div className="mx-auto grid max-w-6xl items-center gap-8 rounded-xl bg-[var(--section-green)] py-2 p-1 md:p-6 md:grid-cols-2 md:p-12">
-        <div className="flex flex-col gap-6 rounded-xl  py-4 px-3 md:py-0 md:px-0 bg-[var(--panel)] p-1 md:p-6">
+        <div className="flex flex-col gap-6 rounded-xl  py-4 px-3 md:py-6 md:px-1 bg-[var(--panel)] p-1 md:p-6">
           {/* Række 1: Before */}
           <div>
             <h3 className="mb-3 text-lg font-bold">Before</h3>
-            <div className="flex items-center gap-2">
+            <div className="flex items-center md:gap-2">
               <div className="flex h-[44px] flex-1 items-center justify-center rounded-full bg-[var(--section-green)]">
-                <p className="mb-0 text-[var(--heading)] md:font-bold ">
+                <p className="mb-0 text-[var(--heading)] font-bold ">
                   Fraud site
                 </p>
               </div>
@@ -19,15 +19,13 @@ export default function BeforeWithSkjolet() {
                 <ArrowRight className="h-5 w-5 md:h-8 md:w-5" />
               </div>
               <div className="flex h-[44px] flex-1 items-center justify-center rounded-full bg-[var(--section-green)]">
-                <p className="mb-0 text-[var(--heading)] md:font-bold">
-                  Payment
-                </p>
+                <p className="mb-0 text-[var(--heading)] font-bold">Payment</p>
               </div>
               <div className="text-[var(--heading)] ">
                 <ArrowRight className="h-5 w-5 md:h-8 md:w-5" />
               </div>
               <div className="flex h-[44px] flex-1 items-center justify-center rounded-full bg-[var(--orange)]">
-                <p className="mb-0 text-[var(--heading)] md:font-bold">
+                <p className="mb-0 text-[var(--section-dark)]  font-bold">
                   Report
                 </p>
               </div>
@@ -39,9 +37,9 @@ export default function BeforeWithSkjolet() {
             <h3 className="mb-3 text-lg font-bold">
               With <em>Skjoldet</em>
             </h3>
-            <div className="flex items-center gap-2">
+            <div className="flex items-center md:gap-2">
               <div className="flex h-[44px] flex-1 items-center justify-center rounded-full bg-[var(--section-green)]">
-                <p className="mb-0 text-[var(--heading)] md:font-bold">
+                <p className="mb-0 text-[var(--heading)] font-bold">
                   Fraud site
                 </p>
               </div>
@@ -49,15 +47,13 @@ export default function BeforeWithSkjolet() {
                 <ArrowRight className="h-5 w-5 md:h-8 md:w-5" />
               </div>
               <div className="flex h-[44px] flex-1 items-center justify-center rounded-full bg-[var(--section-green)]">
-                <p className="mb-0 text-[var(--heading)] md:font-bold ">
-                  Warning
-                </p>
+                <p className="mb-0 text-[var(--heading)] font-bold ">Warning</p>
               </div>
               <div className="text-[var(--heading)]">
                 <ArrowRight className="h-5 w-5 md:h-8 md:w-5" />
               </div>
               <div className="flex h-[44px] flex-1 items-center justify-center rounded-full bg-[var(--sage)]">
-                <p className="mb-0 md:font-bold text-[var(--section-dark)]">
+                <p className="mb-0 font-bold text-[var(--section-dark)]">
                   Stopped
                 </p>
               </div>

@@ -45,7 +45,7 @@ export default function Protect() {
           <div className="flex w-full justify-center lg:w-5/12">
             <img
               className="w-full max-w-[260px] object-contain md:max-w-[440px]"
-              src="/cases/mobil-goWish.png"
+              src="/cases/mobil-gowish.png"
               alt="GoWish app med SKJOLDET advarsel"
             />
           </div>
@@ -97,7 +97,7 @@ export default function Protect() {
                     <span
                       className={`shrink-0 rounded-md px-3 py-1 text-xs font-semibold ${
                         isOrange
-                          ? "bg-[var(--orange)] text-white"
+                          ? "bg-[var(--orange)] text-[var(--section-)] "
                           : "bg-[var(--sage)] text-[var(--section-dark)]"
                       }`}
                     >

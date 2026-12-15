@@ -108,7 +108,7 @@ export default function CasesInsightsPage() {
                 {/* TILFØJ mt-auto HER */}
                 <div className="mt-auto pt-2 text-center text-lg">
                   <Button href="/overview/customer-cases">
-                    Meet our partners
+                    See the results
                   </Button>
                 </div>
               </div>
@@ -133,7 +133,7 @@ export default function CasesInsightsPage() {
                 {/* TILFØJ mt-auto HER */}
                 <div className="mt-auto pt-2 text-center text-lg">
                   <Button href="/overview/customer-cases">
-                    See the results
+                    Meet our partners
                   </Button>
                 </div>
               </div>
