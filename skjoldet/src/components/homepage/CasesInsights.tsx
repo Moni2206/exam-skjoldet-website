@@ -36,7 +36,7 @@ export default function CasesInsights() {
         <div className="bg-[var(--section-green)] flex flex-col overflow-hidden rounded-xl">
           <img
             className="h-[200px] w-full rounded-t-lg bg-white object-cover"
-            src="/cases/Results.png"
+            src="/cases/results.png"
             alt=""
           />
           <div className="flex flex-1 flex-col gap-4 p-4 text-left">
@@ -65,8 +65,8 @@ export default function CasesInsights() {
               Results that can be measured
             </p>
             <p>
-              Early results from Ønskeskyen: [XX] warnings issued to users, and
-              [XX]% of fake shops detected in testing.
+              SKJOLDET finds around 20 new fraud sites every day on average, and
+              the technology is already live in Denmark, Norway and Sweden.
             </p>
           </div>
           <div className="mb-4 text-center md:text-lg text-sm">

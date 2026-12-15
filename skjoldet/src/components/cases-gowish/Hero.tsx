@@ -67,8 +67,8 @@ export default function Hero() {
           <h3 className="text-center">Trust matters most</h3>
           <p>
             Millions of people share wishes with family and friends on
-            Ønskeskyen. The platform has more than 20 million registered users
-            worldwide. One link to a fake webshop can cost both money and trust.
+            Ønskeskyen. One link to a fake webshop can cost both money and
+            trust.
           </p>
         </div>
       </div>
