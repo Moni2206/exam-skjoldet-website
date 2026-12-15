@@ -12,8 +12,12 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "SKJOLDET Business",
+  title: {
+    default: "SKJOLDET Business",
+    template: "%s | SKJOLDET Business",
+  },
   description: "Stopping fraud before money moves.",
+  s,
 };
 
 export default function RootLayout({ children }) {

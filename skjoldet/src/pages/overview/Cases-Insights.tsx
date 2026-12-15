@@ -10,6 +10,7 @@ const insights = [
     title: "Understanding the network behind online fraud",
     text: "Fraudulent websites are often part of interconnected networks. SKJOLDET's technology helps identify relationships between suspicious domains and shared payment infrastructure.",
     href: "/overview/customer-cases",
+    cta: "Explore the technology",
   },
   {
     image: "/cases/Ps5.png",
@@ -19,6 +20,7 @@ const insights = [
     title: "Black Week scam: Fake PS5 and GTA VI offers",
     text: "Scammers exploit the hype around major gaming releases with fake webshop offers. SKJOLDET highlights the warning signs and helps consumers recognise suspicious websites.",
     href: "/overview/customer-cases",
+    cta: "See the warning signs",
   },
 ];
 
@@ -54,7 +56,7 @@ export default function CasesInsightsPage() {
             <div className="flex flex-col items-start justify-center gap-4 p-6 text-left md:p-12">
               <div>
                 <p className="text-sm">Customer Cases</p>
-                <h3 className="font-bold text-[var(--heading)]">Ønskeskyen</h3>
+                <h2 className="font-bold text-[var(--heading)]">Ønskeskyen</h2>
                 <p>
                   Warning users before they reach a fake shop. SKJOLDET warns
                   users in the app when a link leads to a suspected fake
@@ -91,7 +93,7 @@ export default function CasesInsightsPage() {
             <div className="border-[var(--sage)]/30 bg-[var(--section-green)] border overflow-hidden rounded-xl grid md:grid-cols-2">
               <img
                 className="h-[200px] md:h-full w-full object-cover"
-                src="/cases/Results.png"
+                src="/cases/results.png"
                 alt=""
               />
               <div className="flex flex-1 flex-col gap-4 p-4 text-left">
@@ -105,7 +107,9 @@ export default function CasesInsightsPage() {
                 </p>
                 {/* TILFØJ mt-auto HER */}
                 <div className="mt-auto pt-2 text-center text-lg">
-                  <Button href="/overview/customer-cases">Learn More</Button>
+                  <Button href="/overview/customer-cases">
+                    Meet our partners
+                  </Button>
                 </div>
               </div>
             </div>
@@ -122,12 +126,15 @@ export default function CasesInsightsPage() {
                   Results that can be measured
                 </p>
                 <p>
-                  Early results from Ønskeskyen: [XX] warnings issued to users,
-                  and [XX]% of fake shops detected in testing.
+                  SKJOLDET finds around 20 new fraud sites every day on average,
+                  and the technology is already live in Denmark, Norway and
+                  Sweden.
                 </p>
                 {/* TILFØJ mt-auto HER */}
                 <div className="mt-auto pt-2 text-center text-lg">
-                  <Button href="/overview/customer-cases">Learn More</Button>
+                  <Button href="/overview/customer-cases">
+                    See the results
+                  </Button>
                 </div>
               </div>
             </div>
@@ -161,7 +168,7 @@ export default function CasesInsightsPage() {
                     <p className="mb-0">{item.text}</p>
                   </div>
                   <div className="shrink-0">
-                    <Button href={item.href}>Learn More</Button>
+                    <Button href={item.href}>{item.cta}</Button>
                   </div>
                 </div>
               </div>
