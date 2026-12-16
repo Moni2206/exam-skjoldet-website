@@ -1,6 +1,15 @@
+import Image from "next/image";
 import Header from "@/components/Header";
 import Button from "@/components/Button";
 import Footer from "@/components/Footer";
+import Breadcrumb from "@/components/Breadcrumb";
+
+export const metadata = {
+  title: "Cases & Insights",
+  description:
+    "Discover how SKJOLDET helps businesses and consumers stay ahead of digital fraud. Explore real-world partnerships, measurable results, and emerging online threats.",
+};
+
 const insights = [
   {
     image: "/cases/Technology.svg",
@@ -13,7 +22,7 @@ const insights = [
     cta: "Explore the technology",
   },
   {
-    image: "/cases/Ps5.png",
+    image: "/cases/PS5GTA.png",
     alt: "Fake PS5 and GTA VI offer",
     label: "Threat Alerts",
     imageClass: "object-cover",
@@ -26,16 +35,22 @@ const insights = [
 
 export default function CasesInsightsPage() {
   return (
-    <div className="min-h-screen flex flex-col bg-[var(--section-dark)] ">
+    <div className="flex min-h-screen flex-col bg-[var(--section-dark)]">
       <Header />
 
       <main className="flex-1">
         {/* Intro */}
-        <section className="bg-[var(--section-dark)] mx-auto max-w-6xl py-20 px-6 ">
-          <div className=" text-center">
+        <section className="mx-auto max-w-6xl bg-[var(--section-dark)] px-6 py-20">
+          <Breadcrumb
+            items={[
+              { label: "Home", href: "/" },
+              { label: "Cases & Insights" },
+            ]}
+          />
+          <div className="text-center">
             <h1>Cases & Insights</h1>
 
-            <p className="mx-auto mt-4 max-w-3xl ">
+            <p className="mx-auto mt-4 max-w-3xl">
               Discover how SKJOLDET helps businesses and consumers stay ahead of
               digital fraud. Explore real-world partnerships, measurable
               results, technology insights and examples of emerging online
@@ -46,12 +61,17 @@ export default function CasesInsightsPage() {
 
         {/* Cases */}
         <section className="px-6 pb-20 md:pb-28">
-          <div className="mx-auto max-w-6xl grid overflow-hidden rounded-xl border border-[var(--sage)]/30 bg-[var(--section-green)] md:grid-cols-2">
-            <img
-              className="h-[260px] w-full object-cover md:h-full"
-              src="/cases/goWish.png"
-              alt="Person using Ønskeskyen on a phone"
-            />
+          <div className="mx-auto grid max-w-6xl overflow-hidden rounded-xl border border-[var(--sage)]/30 bg-[var(--section-green)] md:grid-cols-2">
+            <div className="relative h-[260px] w-full md:h-full md:min-h-[360px]">
+              <Image
+                src="/cases/goWish.png"
+                alt="Person using Ønskeskyen on a phone"
+                fill
+                priority
+                sizes="(max-width: 768px) 100vw, 50vw"
+                className="object-cover"
+              />
+            </div>
 
             <div className="flex flex-col items-start justify-center gap-4 p-6 text-left md:p-12">
               <div>
@@ -85,17 +105,21 @@ export default function CasesInsightsPage() {
         </section>
 
         {/* Results & partners */}
-        <section className=" mx-auto max-w-6xl px-6 pb-20 md:pb-28">
+        <section className="mx-auto max-w-6xl px-6 pb-20 md:pb-28">
           <h2 className="mb-8 text-left">Results & Partners</h2>
 
-          <div className="mx-auto max-w-6xl grid overflow-hidden rounded-xl gap-4 md:grid-cols-2">
+          <div className="mx-auto grid max-w-6xl gap-4 overflow-hidden rounded-xl md:grid-cols-2">
             {/* Kort 1 */}
-            <div className="border-[var(--sage)]/30 bg-[var(--section-green)] border overflow-hidden rounded-xl grid md:grid-cols-2">
-              <img
-                className="h-[200px] md:h-full w-full object-cover"
-                src="/cases/results.png"
-                alt=""
-              />
+            <div className="grid overflow-hidden rounded-xl border border-[var(--sage)]/30 bg-[var(--section-green)] md:grid-cols-2">
+              <div className="relative h-[200px] w-full md:h-full">
+                <Image
+                  src="/cases/clean-dashboard.png"
+                  alt="SKJOLDET research and payment innovation network"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 25vw"
+                  className="object-cover"
+                />
+              </div>
               <div className="flex flex-1 flex-col gap-4 p-4 text-left">
                 <p className="font-bold text-[var(--heading)]">
                   Backed by a strong network
@@ -105,7 +129,6 @@ export default function CasesInsightsPage() {
                   innovation partners across Denmark and Europe, from research
                   to payments, to stop fraud before it reaches consumers.
                 </p>
-                {/* TILFØJ mt-auto HER */}
                 <div className="mt-auto pt-2 text-center text-lg">
                   <Button href="/overview/customer-cases">
                     See the results
@@ -115,12 +138,16 @@ export default function CasesInsightsPage() {
             </div>
 
             {/* Kort 2 */}
-            <div className="border-[var(--sage)]/30 bg-[var(--section-green)] border overflow-hidden rounded-xl grid md:grid-cols-2">
-              <img
-                className="h-[200px] md:h-full w-full bg-white object-cover"
-                src="/cases/skjoldet-partner-logoer.png"
-                alt=""
-              />
+            <div className="grid overflow-hidden rounded-xl border border-[var(--sage)]/30 bg-[var(--section-green)] md:grid-cols-2">
+              <div className="relative h-[200px] w-full bg-white md:h-full">
+                <Image
+                  src="/cases/skjoldet-partner.png"
+                  alt="SKJOLDET partner logos"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 25vw"
+                  className="object-cover"
+                />
+              </div>
               <div className="flex flex-1 flex-col gap-4 p-4 text-left">
                 <p className="font-bold text-[var(--heading)]">
                   Results that can be measured
@@ -130,7 +157,6 @@ export default function CasesInsightsPage() {
                   and the technology is already live in Denmark, Norway and
                   Sweden.
                 </p>
-                {/* TILFØJ mt-auto HER */}
                 <div className="mt-auto pt-2 text-center text-lg">
                   <Button href="/overview/customer-cases">
                     Meet our partners
@@ -152,10 +178,12 @@ export default function CasesInsightsPage() {
                 className="grid overflow-hidden rounded-xl border border-[var(--sage)]/30 bg-[var(--section-green)] md:min-h-[200px] md:grid-cols-[240px_1fr]"
               >
                 <div className="relative h-[200px] md:h-full">
-                  <img
-                    className={`absolute inset-0 h-full w-full ${item.imageClass}`}
+                  <Image
                     src={item.image}
                     alt={item.alt}
+                    fill
+                    sizes="(max-width: 768px) 100vw, 240px"
+                    className={item.imageClass}
                   />
                 </div>
 
