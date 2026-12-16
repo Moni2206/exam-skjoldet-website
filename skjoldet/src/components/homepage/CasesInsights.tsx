@@ -2,14 +2,14 @@ import Button from "@/components/Button";
 
 export default function CasesInsights() {
   return (
-    <section className="bg-[var(--section-dark)] px-8 pt-[72px] pb-24 ">
+    <section className="bg-[var(--section-dark)] px-8 pt-[72px] pb-24  ">
       <div className="mx-auto max-w-[1200px] flex flex-row justify-between text-center">
         <h2>Cases & insights</h2>
         <div className="md:text-lg text-sm mb-2 ml-1 md:ml-0">
           <Button href="/overview/Cases-Insights">See our cases</Button>
         </div>
       </div>
-      <p className="mx-auto  mt-4    ">
+      <p className="mx-auto max-w-[1200px]   mt-4    ">
         We have helped many companies to stop fraud and protect their customers.
         Here are some of our cases and insights.
       </p>
@@ -38,7 +38,7 @@ export default function CasesInsights() {
         <div className="bg-[var(--section-green)] flex flex-col overflow-hidden rounded-xl">
           <img
             className="h-[200px] w-full rounded-t-lg bg-white object-cover"
-            src="/cases/results.png"
+            src="/cases/clean-dashboard.png"
             alt=""
           />
           <div className="flex flex-1 flex-col gap-4 p-4 text-left">
@@ -59,7 +59,7 @@ export default function CasesInsights() {
         <div className="bg-[var(--section-green)] flex flex-col overflow-hidden rounded-xl">
           <img
             className="h-[200px] w-full rounded-t-lg bg-white object-cover"
-            src="/cases/skjoldet-partner-logoer.png"
+            src="/cases/skjoldet-partner.png"
             alt=""
           />
           <div className="flex flex-1 flex-col gap-4 p-4 text-left">
